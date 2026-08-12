@@ -1,0 +1,30 @@
+{
+  "name": "wazapin",
+  "version": "0.1.0",
+  "description": "Send WhatsApp messages, manage channels, templates, and webhooks with Wazapin CLI. Multi-org support, dry-run safety, and agent-ready structured output.",
+  "author": {
+    "name": "Wazapin",
+    "email": "hello@wazapin.com",
+    "url": "https://wazapin.com"
+  },
+  "homepage": "https://wazapin.com",
+  "repository": "https://github.com/wazapin/agent-skill",
+  "license": "MIT",
+  "keywords": ["wazapin", "whatsapp", "messaging", "api"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Wazapin",
+    "shortDescription": "Send WhatsApp messages, manage channels, and debug delivery from Codex.",
+    "longDescription": "Wazapin is a WhatsApp Business API platform. This plugin helps Codex send messages, manage channels across organizations, inspect webhook events, and debug delivery issues. Includes dry-run safety rails, multi-org support, and token-efficient structured output.",
+    "developerName": "Wazapin",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write", "Workflow"],
+    "defaultPrompt": ["Send a WhatsApp message", "List my channels", "Debug a failed message"],
+    "websiteURL": "https://wazapin.com",
+    "documentationURL": "https://docs.wazapin.id",
+    "brandColor": "#098C79",
+    "logo": "./assets/wazapin-logo.png",
+    "screenshots": []
+  }
+}

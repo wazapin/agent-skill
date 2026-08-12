@@ -1,0 +1,16 @@
+{
+  "name": "wazapin",
+  "description": "Send WhatsApp messages, manage channels, templates, and webhooks with Wazapin CLI. Multi-org support, dry-run safety, and agent-ready structured output.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Wazapin",
+    "email": "hello@wazapin.com",
+    "url": "https://wazapin.com"
+  },
+  "homepage": "https://wazapin.com",
+  "repository": "https://github.com/wazapin/agent-skill",
+  "license": "MIT",
+  "skills": "./skills/",
+  "rules": "./rules/",
+  "mcpServers": "./mcp.json"
+}

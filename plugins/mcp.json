@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "wazapin": {
+      "url": "https://api.wazapin.id/mcp"
+    }
+  }
+}

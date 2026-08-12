@@ -1,0 +1,43 @@
+# Wazapin Safety Rules
+
+## MANDATORY — Never violate these rules
+
+### 1. NEVER send a message without explicit user consent
+- ALWAYS run `wazapin messages send --dry-run` first
+- Show the preview to the user
+- Wait for explicit "yes" / "send" / "confirm" from the user
+- Only then run the actual send command
+- NEVER auto-send based on inferred intent
+
+### 2. NEVER delete or revoke resources without confirmation
+- `wazapin api-keys` — list only, never revoke without asking
+- `wazapin webhooks` — list only, never delete without asking
+- Use `--dry-run` if available, otherwise ask first
+
+### 3. ALWAYS validate IDs before using them
+- Channel IDs: run `wazapin channels list` to verify
+- Org slugs: run `wazapin orgs` to verify
+- Never paste user-provided strings directly as IDs without checking
+
+### 4. ALWAYS use the correct org
+- Check `wazapin orgs` to see available orgs
+- Use `--org <slug>` to scope to the correct org
+- Never assume which org a channel belongs to
+
+### 5. Token efficiency
+- Use `--fields id,name,status` on list commands
+- Use `--output json` for structured parsing
+- Use `--quiet` to suppress warnings in pipelines
+- Avoid fetching full objects when only IDs are needed
+
+### 6. Error handling
+- Check `meta.changed` — if `false`, the operation was a no-op
+- Check `meta.truncated` — if `true`, use `--limit` or `--offset` for more
+- Check `error.code` — each code has a `fix` field with recovery steps
+- Check exit codes: 0=ok, 1=error, 2=usage, 3=not_found, 4=permission, 5=conflict
+
+### 7. Auth safety
+- NEVER log or print the access token
+- NEVER include credentials in command output
+- If `wazapin doctor` shows `auth.status: "expired"`, tell the user to run `wazapin login`
+- Use `WAZAPIN_API_KEY` env var for CI, never hardcode in scripts

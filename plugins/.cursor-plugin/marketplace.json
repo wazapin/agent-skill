@@ -1,0 +1,25 @@
+{
+  "plugins": [
+    {
+      "id": "wazapin",
+      "name": "Wazapin",
+      "displayName": "Wazapin",
+      "description": "Send WhatsApp messages, manage channels, templates, and webhooks with Wazapin CLI.",
+      "author": "Wazapin",
+      "homepage": "https://wazapin.com",
+      "repository": "https://github.com/wazapin/agent-skill",
+      "license": "MIT",
+      "logo": "assets/wazapin-logo.png",
+      "category": "developer-tools",
+      "tags": ["whatsapp", "messaging", "api"],
+      "skills": [
+        { "name": "wazapin-messaging", "description": "Send/list messages, templates, media" },
+        { "name": "wazapin-channels", "description": "List/get channels, multi-org management" },
+        { "name": "wazapin-debug", "description": "Doctor, webhook inspection, delivery debugging" }
+      ],
+      "mcpServers": [
+        { "id": "wazapin", "url": "https://api.wazapin.id/mcp" }
+      ]
+    }
+  ]
+}
